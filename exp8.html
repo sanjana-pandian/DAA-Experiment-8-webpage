@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Travelling Salesman Problem</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#667eea,#764ba2);
+    padding:40px;
+}
+
+.container{
+    width:90%;
+    max-width:1100px;
+    margin:auto;
+    background:white;
+    border-radius:15px;
+    padding:30px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.25);
+}
+
+h1{
+    text-align:center;
+    color:#3F51B5;
+    margin-bottom:25px;
+}
+
+.card{
+    background:#EEF4FF;
+    border-left:6px solid #3F51B5;
+    padding:18px;
+    border-radius:8px;
+    margin-bottom:25px;
+}
+
+.card h2{
+    color:#283593;
+    margin-bottom:10px;
+}
+
+.card p{
+    font-size:17px;
+    line-height:1.6;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:20px;
+}
+
+th{
+    background:#3F51B5;
+    color:white;
+    padding:12px;
+}
+
+td{
+    border:1px solid #ddd;
+    text-align:center;
+    padding:12px;
+}
+
+tr:nth-child(even){
+    background:#f7f7f7;
+}
+
+.result{
+    background:#E8F5E9;
+    border-left:6px solid #2E7D32;
+    padding:18px;
+    border-radius:8px;
+    margin-top:25px;
+}
+
+.footer{
+    margin-top:30px;
+    text-align:center;
+    font-weight:bold;
+    color:#555;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Travelling Salesman Problem (TSP)</h1>
+
+<div class="card">
+
+<h2>Problem Statement</h2>
+
+<p>
+
+The Travelling Salesman Problem (TSP) finds the shortest possible tour that
+visits every city exactly once and returns to the starting city.
+The given Python program verifies the optimal solution using the
+<b>Brute Force</b> approach by checking all possible tours.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>Cost Matrix</h2>
+
+<table>
+
+<tr>
+<th>City</th>
+<th>A</th>
+<th>B</th>
+<th>C</th>
+<th>D</th>
+<th>E</th>
+</tr>
+
+<tr>
+<th>A</th>
+<td>INF</td>
+<td>10</td>
+<td>8</td>
+<td>9</td>
+<td>7</td>
+</tr>
+
+<tr>
+<th>B</th>
+<td>10</td>
+<td>INF</td>
+<td>10</td>
+<td>5</td>
+<td>6</td>
+</tr>
+
+<tr>
+<th>C</th>
+<td>8</td>
+<td>10</td>
+<td>INF</td>
+<td>8</td>
+<td>9</td>
+</tr>
+
+<tr>
+<th>D</th>
+<td>9</td>
+<td>5</td>
+<td>8</td>
+<td>INF</td>
+<td>6</td>
+</tr>
+
+<tr>
+<th>E</th>
+<td>7</td>
+<td>6</td>
+<td>9</td>
+<td>6</td>
+<td>INF</td>
+</tr>
+
+</table>
+
+</div>
+
+<div class="result">
+
+<h2>Optimal Solution</h2>
+
+<p><b>Optimal Tour:</b> A → C → D → B → E → A</p>
+
+<br>
+
+<p><b>Minimum Cost:</b> 34</p>
+
+</div>
+
+<div class="card">
+
+<h2>Path Verification</h2>
+
+<table>
+
+<tr>
+<th>Path</th>
+<th>Cost</th>
+</tr>
+
+<tr>
+<td>A → C</td>
+<td>8</td>
+</tr>
+
+<tr>
+<td>C → D</td>
+<td>8</td>
+</tr>
+
+<tr>
+<td>D → B</td>
+<td>5</td>
+</tr>
+
+<tr>
+<td>B → E</td>
+<td>6</td>
+</tr>
+
+<tr>
+<td>E → A</td>
+<td>7</td>
+</tr>
+
+<tr style="background:#C8E6C9;font-weight:bold;">
+<td>Total Cost</td>
+<td>34</td>
+</tr>
+
+</table>
+
+</div>
+
+<div class="card">
+
+<h2>Algorithm Complexity</h2>
+
+<table>
+
+<tr>
+<th>Property</th>
+<th>Value</th>
+</tr>
+
+<tr>
+<td>Technique Used</td>
+<td>Brute Force</td>
+</tr>
+
+<tr>
+<td>Time Complexity</td>
+<td>O(n!)</td>
+</tr>
+
+<tr>
+<td>Space Complexity</td>
+<td>O(n)</td>
+</tr>
+
+</table>
+
+</div>
+
+<div class="footer">
+
+
+
+</div>
+
+</div>
+
+</body>
+</html>
